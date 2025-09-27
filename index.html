@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Website</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <h1>Let's shop</h1>
+    <ul>
+      <li><a onclick="filterProducts('all')">All</a></li>
+      <li><a onclick="filterProducts('Dress')">Dresses</a></li>
+      <li><a onclick="filterProducts('Footware')">Footware</a></li>
+      <li><a onclick="filterProducts('watch')">watches</a></li>
+      <li><a onclick="toggleCart()"> Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </nav>
+
+  <!-- Product Grid -->
+  <section class="product-grid">
+    <!-- Dresses -->
+    <div class="product-card Dress">
+      <img src="images/Dress1.jpeg" alt="Dress">
+      <h3>Lavender Summer Dress</h3>
+      <p>$45</p>
+      <button onclick="addToCart('Lavender Summer Dress', 45)">Add to Cart</button>
+    </div>
+    <div class="product-card Dress">
+      <img src="images/Dress2.jpeg" alt="Dress">
+      <h3>Blue Pleated Dress</h3>
+      <p>$52</p>
+      <button onclick="addToCart('Blue Pleated Dress', 52)">Add to Cart</button>
+    </div>
+    <div class="product-card Dress">
+      <img src="images/Dress3.jpeg" alt="Dress">
+      <h3>Pink Blossom Dress</h3>
+      <p>$48</p>
+      <button onclick="addToCart('Pink Blossom Dress', 48)">Add to Cart</button>
+    </div>
+    <div class="product-card Dress">
+      <img src="images/Dress4.jpeg" alt="Dress">
+      <h3>Green Classic Dress</h3>
+      <p>$50</p>
+      <button onclick="addToCart('Green Classic Dress', 50)">Add to Cart</button>
+    </div>
+    <div class="product-card Dress">
+      <img src="images/Dress5.jpeg" alt="Dress">
+      <h3>Navy Rose Dress</h3>
+      <p>$55</p>
+      <button onclick="addToCart('Navy Rose Dress', 55)">Add to Cart</button>
+    </div>
+    <div class="product-card Dress">
+      <img src="images/Dress6.jpeg" alt="Dress">
+      <h3>Butterfly Dress</h3>
+      <p>$40</p>
+      <button onclick="addToCart('Butterfly Dress', 40)">Add to Cart</button>
+    </div>
+
+    <!-- Footware -->
+    <div class="product-card Footware">
+      <img src="images/Footware1.jpeg" alt="Footware">
+      <h3>Brown Sandals</h3>
+      <p>$60</p>
+      <button onclick="addToCart('Brown Sandals', 60)">Add to Cart</button>
+    </div>
+    <div class="product-card Footware">
+      <img src="images/Footware2.jpeg" alt="Footware">
+      <h3>Pink Slip-ons</h3>
+      <p>$55</p>
+      <button onclick="addToCart('Pink Slip-ons', 55)">Add to Cart</button>
+    </div>
+    <div class="product-card Footware">
+      <img src="images/Footware3.jpeg" alt="Footware">
+      <h3>Maroon Slippers</h3>
+      <p>$50</p>
+      <button onclick="addToCart('Maroon Slippers', 50)">Add to Cart</button>
+    </div>
+    <div class="product-card Footware">
+      <img src="images/Footware4.jpeg" alt="Footware">
+      <h3>Peach Flats</h3>
+      <p>$45</p>
+      <button onclick="addToCart('Peach Flats', 45)">Add to Cart</button>
+    </div>
+    <div class="product-card Footware">
+      <img src="images/Footware5.jpeg" alt="Footware">
+      <h3>Black Flats</h3>
+      <p>$42</p>
+      <button onclick="addToCart('Black Flats', 42)">Add to Cart</button>
+    </div>
+    <div class="product-card Footware">
+      <img src="images/Footware6.jpeg" alt="Footware">
+      <h3>Beige Comfort Sandals</h3>
+      <p>$45</p>
+      <button onclick="addToCart('Beige Comfort Sandals', 45)">Add to Cart</button>
+    </div>
+
+    <!-- Handbags -->
+    <div class="product-card watch">
+      <img src="images/watch1.jpeg" alt="Watch">
+      <h3>Stylish Watch</h3>
+      <p>$80</p>
+      <button onclick="addToCart('Stylish Watch', 80)">Add to Cart</button>
+    </div>
+    <div class="product-card watch">
+      <img src="images/watch2.jpeg" alt="Watch">
+      <h3>Elegant Pink Watch</h3>
+      <p>$90</p>
+      <button onclick="addToCart('Elegant Pink Watch', 90)">Add to Cart</button>
+    </div>
+    <div class="product-card watch">
+      <img src="images/watch3.jpeg" alt="Watch">
+      <h3>Classic Green Watch</h3>
+      <p>$70</p>
+      <button onclick="addToCart('Classic Green Watch', 70)">Add to Cart</button>
+    </div>
+    <div class="product-card watch">
+      <img src="images/watch4.jpeg" alt="Watch">
+      <h3>Black Dial Watch</h3>
+      <p>$75</p>
+      <button onclick="addToCart('Black Dial Watch', 75)">Add to Cart</button>
+    </div>
+    <div class="product-card watch">
+      <img src="images/watch5.jpeg" alt="Watch">
+      <h3>Purple Premium Watch</h3>
+      <p>$95</p>
+      <button onclick="addToCart('Purple Premium Watch', 95)">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart Items Box -->
+  <div id="cart-items">
+    <h3>Your Cart</h3>
+    <ul id="cart-list"></ul>
+    <p id="cart-total">Total: $0</p>
+    <button id="checkout-btn">conform</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
